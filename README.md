@@ -27,6 +27,6 @@
 
 <!-- <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=funghang&show_icons=true&locale=en&layout=compact" alt="funghang" /></p> -->
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=funghang&show_icons=true&locale=en" alt="funghang" /></p>
+<!-- <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=funghang&show_icons=true&locale=en" alt="funghang" /></p> -->
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=funghang&" alt="funghang" /></p>
